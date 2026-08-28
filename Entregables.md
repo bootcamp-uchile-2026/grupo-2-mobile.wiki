@@ -5,7 +5,7 @@ En este hito se entregaran:
 Nombre: Login/Account
 Objetivo: Sirve para identificar al usuario (correo y contraseña) y permite el ingreso como invitado, en el perfil permitirá ver pedidos, huella verde, información, etc.
 Descripción de interacciones: Ingreso como usuario o invitado, lleva a la página de perfil
-![alt](https://postimg.cc/N2R19jyX)
+![]("https://postimg.cc/N2R19jyX")
 
 
 Nombre: Home
