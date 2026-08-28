@@ -38,7 +38,7 @@ Descripción de interacciones: En Nosotros podemos ingresar a la página individ
 Objetivo: Página individual de cada emprendedor, donde podemos ver otras fotos, leer acerca de su historia o los productos que tienen en la app y su su huella verde. La huella verde se mide según un indicador de llenado que es solo un indicador visual para esta entrega.
 Descripción de interacciones: Tenemos acceso al menú inferior descrito en Home y volver a la página anterior.
 
-[[https://github.com/bioqu/imagenes/blob/main/PaginaProducto.png]]
+[[https://github.com/bioqu/imagenes/blob/main/PaginaEmprendedor.png]]
 
 ## Nombre: Carrito
 Objetivo: Página de carrito que contiene tres pantallas, la primera para ver los productos en ella, la segunda para ingresar los datos de envío y la última para elegir el método de compra.
