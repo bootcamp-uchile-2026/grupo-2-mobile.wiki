@@ -4,6 +4,8 @@ Bienvenidos a la wiki del Grupo 2 del Bootcamp de Desarrollo de Aplicaciones Mó
 
 # ChangeLog (Registro de Cambios)
 27/10/2026
+- fix: correcciones post v1. [fd525defe9c2473f2fb299cdba3d2aec20c0ad44](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/fd525defe9c2473f2fb299cdba3d2aec20c0ad44)
+- Se añade README.md al proyecto. [9311396f4c0bd854ad8dc9bbad0720a0b440b8d0](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/9311396f4c0bd854ad8dc9bbad0720a0b440b8d0)
 - Release tag v1.0 de Buen Origen. [3efd0f0ecd1c92329a036c8432d5707f45bfae7f](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/3efd0f0ecd1c92329a036c8432d5707f45bfae7f)
 - Se añade snackbar hostate para agregar mensaje de que se añadió el producto desde la página del producto. [5d89f528dff74b409bd5fff6289a76fcaabe0378](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/5d89f528dff74b409bd5fff6289a76fcaabe0378)
 - Se hacer merge de rama Login-mix. [f276ab6b5de7bdb1238ea196606cf4fe19b1f148](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/f276ab6b5de7bdb1238ea196606cf4fe19b1f148)
