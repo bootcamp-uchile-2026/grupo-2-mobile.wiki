@@ -7,7 +7,7 @@ Bienvenidos a la wiki del Grupo 2 del Bootcamp de Desarrollo de Aplicaciones Mó
 - Fix: correcciones post v1. Correcciones posteriores a v1 (v1.0.1)[fd525defe9c2473f2fb299cdba3d2aec20c0ad44](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/fd525defe9c2473f2fb299cdba3d2aec20c0ad44)
 - Se añade README.md al proyecto. [9311396f4c0bd854ad8dc9bbad0720a0b440b8d0](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/9311396f4c0bd854ad8dc9bbad0720a0b440b8d0)
 - Release tag v1.0.0 de Buen Origen. [3efd0f0ecd1c92329a036c8432d5707f45bfae7f](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/3efd0f0ecd1c92329a036c8432d5707f45bfae7f)
-- Se añade SnackbarHostState para agregar mensaje de que se añadió el producto desde la página del producto. [5d89f528dff74b409bd5fff6289a76fcaabe0378](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/5d89f528dff74b409bd5fff6289a76fcaabe0378)
+- Se añade SnackbarHostState para agregar mensaje de que se añadió el producto desde la pantalla del producto. [5d89f528dff74b409bd5fff6289a76fcaabe0378](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/5d89f528dff74b409bd5fff6289a76fcaabe0378)
 - Se realiza merge de rama Login-mix. [f276ab6b5de7bdb1238ea196606cf4fe19b1f148](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/f276ab6b5de7bdb1238ea196606cf4fe19b1f148)
 - Se formaliza modelo login mixto, se agrega vertical scroll para la pantalla home y cart para poder moverla en caso de estar teléfono en horizontal. [71b1c6ae072bc8353018cccd135b7ba244c140ea](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/71b1c6ae072bc8353018cccd135b7ba244c140ea)
 - Cambio de pantalla de login, ahora la pantalla es la mitad izquierda, y se usa como login/account, versión 2. [643cdca3c488cf6960621fc328f684fd43a5e7bb](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/643cdca3c488cf6960621fc328f684fd43a5e7bb)
@@ -29,7 +29,7 @@ Bienvenidos a la wiki del Grupo 2 del Bootcamp de Desarrollo de Aplicaciones Mó
 - Se crea viewModel para la autenticación de usuario en la aplicación de manera falsa (requiere email y contraseña) o como invitado. [15c9f879547b8621b2b224527828c129885d12de](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/15c9f879547b8621b2b224527828c129885d12de)
 
 23/10/2026
-- Se agregaron las siguientes pantallas, con contenido mínimo: login o ingreso, página de producto y carro de compra. [9d56c71941f1bfe92b0891b152e9716314748c01](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/9d56c71941f1bfe92b0891b152e9716314748c01)
+- Se agregaron las siguientes pantallas, con contenido mínimo: login o ingreso, pantalla de producto y carro de compra. [9d56c71941f1bfe92b0891b152e9716314748c01](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/9d56c71941f1bfe92b0891b152e9716314748c01)
 
 22/10/2026
 - Mejoras en la navegación recién implementadas. [1b6e2b1734f75c97b8215d077bd48dde1fded304](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/1b6e2b1734f75c97b8215d077bd48dde1fded304)
