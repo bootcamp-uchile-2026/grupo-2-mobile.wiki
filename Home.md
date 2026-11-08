@@ -2,7 +2,7 @@
 
 Bienvenidos a la wiki del Grupo 2 del Bootcamp de Desarrollo de Aplicaciones Móviles – Universidad de Chile 2026. Nuestro proyecto consiste en el desarrollo de Buen Origen, una plataforma de e-commerce que reúne a pequeños productores sustentables en un solo lugar. La aplicación busca ofrecer una experiencia de compra intuitiva, información transparente sobre los productos e indicadores que fomenten decisiones de consumo responsable.
 
-1. Tabla de contenido
+** Tabla de contenido **
 - [Changelog](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/wiki/ChangeLog)
 - [Entregables](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/wiki/Entregables)
 - [Requerimientos](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/wiki/Requerimientos)
