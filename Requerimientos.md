@@ -3,15 +3,15 @@ Entrega: 4 de septiembre 2026 (v1.0)
 
 Foco: Aplicación navegable con estructura base y datos en memoria.
 
-### Historias implementadas
-HU-MO-001 — Crear estructura base navegable de la aplicación móvil
+### 1. Historias implementadas
+- HU-MO-001 — Crear estructura base navegable de la aplicación móvil
 Pantallas principales (Home, Catálogo, Detalle de producto, Emprendedores/About, Detalle de emprendedor, Carrito, Login, Búsqueda).
 Navegación con bottom bar + stack (NavHost en EcoTiendaApp).
-HU-MO-005 — Aplicar Material Design (colores, tipografías y formas)
+- HU-MO-005 — Aplicar Material Design (colores, tipografías y formas)
 Tema Material 3 básico en Jetpack Compose (ui/theme).
-HU-MO-006 (parcial) — Iterar diseño UX/UI
+- HU-MO-006 (parcial) — Iterar diseño UX/UI
 Ajustes de pantallas, login, snackbar, sección About y refinamientos visuales.
-HU-MO-007 (parcial) — Documentar
+- HU-MO-007 (parcial) — Documentar
 README inicial del Hito 1 y descripción de la estructura del proyecto.
 ### Estado técnico: Datos en memoria (DefaultData), ViewModels, carrito no persistente, login simulado, sin conexión a API.
 
@@ -37,6 +37,6 @@ Dependencia de DataStore agregada (uso aún limitado).
 # Hito 3
 Foco: Implementación de la API Backend.
 
-###Historias
+### Historias
 HU-MO-004 — Integración real con la API de Backend
 (En el repositorio mobile aún no aparece la conexión; la arquitectura quedó preparada en el Hito 2).
