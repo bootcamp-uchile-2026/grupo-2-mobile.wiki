@@ -61,9 +61,11 @@ La capa de datos está diseñada para que, cuando exista la API, se pueda agrega
 ---
 
 **IDEA: FOTO DE LA APLICACIÓN (TÉCNICO)**
-
-Sugerencia de capturas para adjuntar:
 1. Diagrama o captura de la estructura de paquetes (`data/`, `ui/`, `viewmodel/`).
-2. Captura del `NavHost` o lista de rutas.
-3. Captura de la base de datos Room (Entities / DAO).
-4. Screenshots de las pantallas principales (Home, Catálogo, Detalle, Carrito).
+<img width="312" height="585" alt="Captura de pantalla 2026-11-08 a la(s) 4 09 09 p m" src="https://github.com/user-attachments/assets/54ea73cd-55a6-42db-b433-138590ba3458" />
+
+2. Captura del `NavHost`.
+<img width="521" height="542" alt="Captura de pantalla 2026-11-08 a la(s) 4 11 19 p m" src="https://github.com/user-attachments/assets/80c24838-fa4e-490e-b291-907e5ae37da9" />
+
+3. Capturas de las pantallas principales (Home, Catálogo, Detalle, Carrito).
+
