@@ -6,3 +6,4 @@ Bienvenidos a la wiki del Grupo 2 del Bootcamp de Desarrollo de Aplicaciones Mó
 - [Changelog](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/wiki/ChangeLog)
 - [Entregables](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/wiki/Entregables)
 - [Requerimientos](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/wiki/Requerimientos)
+- [Arquitectura de la aplicación Móvil](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/wiki/Arquitectura-de-aplicaci%C3%B3n-M%C3%B3vil)
