@@ -33,7 +33,7 @@ Dependencia de DataStore agregada (uso aún limitado).
 ### Estado técnico: Persistencia local completa (productos, productores, usuarios y carrito). App navegable con datos que sobreviven al cierre de la aplicación. Sin API real.
 
 # Hito 3
-##Foco: Implementación de la API Backend.
+## Foco: Implementación de la API Backend.
 
 ### 1. Historias
 - HU-MO-004 — Integración real con la API de Backend
