@@ -3,20 +3,20 @@
 Bienvenidos a la wiki del Grupo 2 del Bootcamp de Desarrollo de Aplicaciones Móviles – Universidad de Chile 2026. Nuestro proyecto consiste en el desarrollo de Buen Origen, una plataforma de e-commerce que reúne a pequeños productores sustentables en un solo lugar. La aplicación busca ofrecer una experiencia de compra intuitiva, información transparente sobre los productos e indicadores que fomenten decisiones de consumo responsable.
 
 # ChangeLog (Registro de Cambios)
-Hito 3
+## Hito 3
 - Se implementa API de backend, se decide crear un ApiService por cada Repository y un Dto por cada ApiService para poder ordenar y tener un mejor control de la información. Se utilizan los datos de Room y de la API [696eeddbe810849fdd0d4df853ceaa700647466f](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/696eeddbe810849fdd0d4df853ceaa700647466f)
 
 01/11/2026
 - Resolución de problemas de merge con la rama Main y versiones no modificadas [09a4062b4f9d8ef11a3fb2f892851e13298246ad] (https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/09a4062b4f9d8ef11a3fb2f892851e13298246ad)
 
-Hito 2
+## Hito 2
 17/10/2026
 - Feature: wireframe mobile. Implementación de wireframes mobile. [27d7b3ae866d2c9ede3ba47cbc29af9db2d09d74](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/27d7b3ae866d2c9ede3ba47cbc29af9db2d09d74)
 - Feature: data sqlite2. Actualización de la capa de datos con SQLite/Room. [ef2e9949ddb6e284c08f1f1b360d5daab0ee0def](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/ef2e9949ddb6e284c08f1f1b360d5daab0ee0def)
 - Fix: post v1. Correcciones posteriores a v1 (v1.0.1). [45a897aa1250b214c2a03400609d173b3cb610b6](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/45a897aa1250b214c2a03400609d173b3cb610b6)
 (commit real de los cambios: [fd525defe9c2473f2fb299cdba3d2aec20c0ad44](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/fd525defe9c2473f2fb299cdba3d2aec20c0ad44))
 
-Hito 1
+## Hito 1
 27/08/2026
 - Fix: correcciones post v1. Correcciones posteriores a v1 (v1.0.1)[fd525defe9c2473f2fb299cdba3d2aec20c0ad44](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/fd525defe9c2473f2fb299cdba3d2aec20c0ad44)
 - Se añade README.md al proyecto. [9311396f4c0bd854ad8dc9bbad0720a0b440b8d0](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/9311396f4c0bd854ad8dc9bbad0720a0b440b8d0)
