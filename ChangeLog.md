@@ -1,4 +1,8 @@
 # Hito 3
+12/11/2026
+-Importamos las dependencias para la usar cameraX y lector de texto latino o español desde las fotos, se implemento la comparación de la etiqueta de producto desde foto con la de un producto especifico, la pantalla la llamamos PhotoComp. [https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/a007c92bf02838601a5acb44ecfb11cd45dfacbd](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/a007c92bf02838601a5acb44ecfb11cd45dfacbd)
+
+08/11/2026
 - Se implementa API de backend, se decide crear un ApiService por cada Repository y un Dto por cada ApiService para poder ordenar y tener un mejor control de la información. Se utilizan los datos de Room y de la API [696eeddbe810849fdd0d4df853ceaa700647466f](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/696eeddbe810849fdd0d4df853ceaa700647466f)
 
 01/11/2026
