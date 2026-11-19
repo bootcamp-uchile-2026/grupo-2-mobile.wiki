@@ -1,4 +1,10 @@
 # Hito 3
+19/11/2026
+- Se modificó la apariencia de la app en el checkout o carrito/envío/pago según wireframes de mobile de UX/UI. Se decidio cambiar el campo de comuna y utilizar una lista depurada de las comunas de chile (chilecommunes) para poder elegir y usar la búsqueda gratuita de OpenStreetMap para verificar la calle/nro. Se decidió que no fuera excluyente pero si permitiera confirmar calle/numero.
+Implementación de blog, desde HOME.
+Implementación de función de puntos verdes, CO2 ahorrado. Cambio de diseño según wireframes actualizados de detalle de productos y carrito.
+[57c636b5b4bed9fd3fbdca89b8cca440b18d64f5] (https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/57c636b5b4bed9fd3fbdca89b8cca440b18d64f5)
+
 17/11/2026
 - Se modificó la apariencia de la app en el checkout o carrito/envío/pago según wireframes de mobile de UX/UI. Se decidió cambiar el campo de comuna y utilizar una lista depurada de las comunas de chile (archivo chilecommunes) para poder elegir y usar en la búsqueda gratuita de OpenStreetMap, con el objetivo de verificar la calle/nro. Se decidió que no fuera excluyente pero si permitiera confirmar calle/numero. [d002473d95cf0ded41237d224dfadb586afee1c0](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/commit/d002473d95cf0ded41237d224dfadb586afee1c0)
 
