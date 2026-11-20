@@ -1,14 +1,11 @@
-### 📱 Proyecto Mobile
-* [[Home|Inicio]]
-* [[Arquitectura y Stack|Arquitectura]]
-* [[Setup y Entorno|Instalacion-y-Entorno]]
+### 🌱 Buen Origen · Mobile
+* [[Inicio|Home]]
+* [[Requerimientos]]
+* [[Arquitectura de la aplicación Móvil]]
+* [[Usabilidad de la App]]
+* [[Changelog]]
 
-### 🛠️ Desarrollo y Flujo
-* [[Convenciones Git y PRs|Flujo-de-Trabajo]]
-* [[Pantallas y Navegacion|Pantallas-y-UI]]
-* [[API y Estado|Consumo-API-y-Estado]]
-
-### 🧪 Calidad y Entrega
-* [[Testing y QA|Testing]]
-* [[Roadmap y Sprints|Sprints]]
-* [[FAQ y Troubleshooting|FAQ]]
+---
+### 🔗 Enlaces del Proyecto
+* [Repositorio Mobile (Grupo 2)](https://github.com/bootcamp-uchile-2026/grupo-2-mobile)
+* [Issues y Seguimiento](https://github.com/bootcamp-uchile-2026/grupo-2-mobile/issues)
