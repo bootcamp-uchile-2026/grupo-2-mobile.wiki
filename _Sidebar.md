@@ -1,7 +1,6 @@
 ### 🌱 Buen Origen · Mobile
 * [[Inicio|Home]]
 * [[Requerimientos]]
-* [[Arquitectura de la aplicación Móvil]]
 * [[Usabilidad de la App]]
 * [[Changelog]]
 
